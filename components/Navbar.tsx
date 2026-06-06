@@ -7,7 +7,7 @@ import { ArrowUpRight, Mail, Phone, X } from "lucide-react";
 import Logo from "./Logo";
 
 const NAV_LINKS = [
-  { label: "Inicio", href: "/#inicio" },
+  { label: "Inicio", href: "/" },
   { label: "Servicios", href: "/servicios" },
   { label: "Análisis", href: "/analisis" },
   { label: "Normatividad", href: "/normatividad" },

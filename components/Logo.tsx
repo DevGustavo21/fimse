@@ -15,7 +15,7 @@ export default function Logo({
 
   return (
     <a
-      href="/#inicio"
+      href="/"
       className={`inline-block shrink-0 select-none ${className}`}
       aria-label="FIMSE — Asesoría Patrimonial Independiente"
     >
